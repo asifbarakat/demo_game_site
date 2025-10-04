@@ -1,0 +1,24 @@
+# Vendor directory (Composer dependencies)
+vendor/
+
+# Environment configuration
+includes/config.php
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
